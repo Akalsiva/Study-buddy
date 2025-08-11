@@ -1,0 +1,11 @@
+.landing-container {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero {
+  height: 70vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1950&q=80') no-repeat center center;
+  background-size: cover;
+  color: white;
+}
